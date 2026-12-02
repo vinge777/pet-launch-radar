@@ -5,6 +5,7 @@ import json
 import re
 import ssl
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -77,15 +78,43 @@ class AnchorParser(HTMLParser):
             self._parts = []
 
 
+def decode_response(resp):
+    raw = resp.read()
+    ctype = resp.headers.get_content_charset() or "utf-8"
+    try:
+        return raw.decode(ctype, errors="replace")
+    except Exception:
+        return raw.decode("utf-8", errors="replace")
+
+
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=25, context=SSL_CONTEXT) as resp:
-        raw = resp.read()
-        ctype = resp.headers.get_content_charset() or "utf-8"
-        try:
-            return raw.decode(ctype, errors="replace")
-        except Exception:
-            return raw.decode("utf-8", errors="replace")
+    try:
+        with urllib.request.urlopen(req, timeout=25, context=SSL_CONTEXT) as resp:
+            return decode_response(resp)
+    except (ssl.SSLCertVerificationError, urllib.error.URLError) as exc:
+        reason = getattr(exc, "reason", exc)
+        if not isinstance(reason, ssl.SSLCertVerificationError):
+            raise
+
+        # Keep TLS verification enabled. For public pages with a broken origin
+        # certificate chain, retry through Jina Reader's standard browser fetch.
+        # Reader is explicitly asked to honor the target site's robots.txt.
+        proxy_url = "https://r.jina.ai/" + url
+        proxy_req = urllib.request.Request(
+            proxy_url,
+            headers={
+                "User-Agent": UA,
+                "X-Respond-With": "html",
+                "X-Robots-Txt": "true",
+                "X-Timeout": "30",
+            },
+        )
+        with urllib.request.urlopen(proxy_req, timeout=45, context=SSL_CONTEXT) as resp:
+            content = decode_response(resp)
+            if "<html" not in content.lower() and "<!doctype" not in content.lower():
+                raise RuntimeError(f"Jina Reader did not return HTML for {url}")
+            return content
 
 
 def host_matches(candidate_url, source_url):
