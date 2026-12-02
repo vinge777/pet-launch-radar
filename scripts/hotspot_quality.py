@@ -2,6 +2,7 @@
 import html as html_lib
 import json
 import re
+import ssl
 import urllib.request
 import urllib.parse
 import time
@@ -11,6 +12,12 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data' / 'hotspots.json'
 UA = 'Mozilla/5.0 (compatible; PetLaunchRadar/1.0; +https://github.com/vinge777/pet-launch-radar)'
+
+try:
+    import certifi
+    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CONTEXT = ssl.create_default_context()
 
 LOW_VALUE = re.compile(
     r'anniversary|celebrates?\s+\d+\s+years|years in the community|community event|charity|fundrais|donat|competition|giveaway|photo contest|top tips?|how to|\bguide to\b|advice|method to|keep your (?:dog|cat|pet)|cool your (?:dog|cat|pet)|pet-friendly day out|meet the team|employee story|colleague story|behind the scenes|award(?:ed|s)?\b',
@@ -33,7 +40,7 @@ SUPPLIES_TERMS = re.compile(
 
 def fetch(url, timeout=8):
     req = urllib.request.Request(url, headers={'User-Agent': UA, 'Accept-Language': 'en-US,en;q=0.8'})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CONTEXT) as r:
         raw = r.read()
         charset = r.headers.get_content_charset() or 'utf-8'
         return raw.decode(charset, errors='replace')
