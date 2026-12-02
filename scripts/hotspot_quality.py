@@ -4,6 +4,7 @@ import json
 import re
 import urllib.request
 import urllib.parse
+import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
@@ -96,18 +97,60 @@ def extract_intro(url):
     return compact(' '.join(candidates[:2]), 500)
 
 
+def has_chinese(text):
+    return bool(re.search(r'[\u4e00-\u9fff]', text or ''))
+
+
+def needs_translation(source, translated):
+    source, translated = clean(source), clean(translated)
+    if not source:
+        return False
+    if has_chinese(source) and not re.search(r'[A-Za-z]{4,}', source):
+        return False
+    if not translated or not has_chinese(translated):
+        return True
+    if fp(source) == fp(translated):
+        return True
+    if re.search(r'(?:文章主要介绍|主要内容：|原文摘要暂未识别|中文标题翻译暂不可用)', translated):
+        return True
+    return False
+
+
 def translate(text):
     text = clean(text)
     if not text:
         return ''
-    if re.search(r'[\u4e00-\u9fff]', text) and not re.search(r'[\u3040-\u30ff\uac00-\ud7af]', text) and not re.search(r'[A-Za-z]{4,}', text):
+    if has_chinese(text) and not re.search(r'[A-Za-z]{4,}', text):
         return text
+
+    # Google Translate's public endpoint is retried because occasional TLS,
+    # throttling and transient gateway errors previously caused English to be
+    # silently written into title_zh.
+    for attempt in range(3):
+        try:
+            q = urllib.parse.urlencode({'client':'gtx','sl':'auto','tl':'zh-CN','dt':'t','q':text})
+            data = json.loads(fetch('https://translate.googleapis.com/translate_a/single?' + q, timeout=15))
+            result = ''.join(p[0] for p in (data[0] or []) if p and p[0]).strip()
+            if has_chinese(result) and fp(result) != fp(text):
+                return result
+        except Exception:
+            pass
+        if attempt < 2:
+            time.sleep(1.2 * (attempt + 1))
+
+    # Secondary provider for cases where Google's endpoint is unavailable.
     try:
-        q = urllib.parse.urlencode({'client':'gtx','sl':'auto','tl':'zh-CN','dt':'t','q':text})
-        data = json.loads(fetch('https://translate.googleapis.com/translate_a/single?' + q, timeout=8))
-        return ''.join(p[0] for p in (data[0] or []) if p and p[0]).strip() or text
+        q = urllib.parse.urlencode({'q':text[:450], 'langpair':'en|zh-CN'})
+        data = json.loads(fetch('https://api.mymemory.translated.net/get?' + q, timeout=15))
+        result = clean((data.get('responseData') or {}).get('translatedText', ''))
+        if has_chinese(result) and fp(result) != fp(text):
+            return result
     except Exception:
-        return text
+        pass
+
+    # Empty means translation failed. Never store the English source as a
+    # successful Chinese translation; the next run will retry it.
+    return ''
 
 
 def classify_segment(item):
@@ -196,22 +239,40 @@ def main():
                     x['summary'] = intro
                     x['summary_zh'] = ''
 
-    to_translate = [x for x in items if x.get('summary') and (not x.get('summary_zh') or weak_summary(x.get('summary_zh',''), x.get('title_zh') or x.get('title','')))]
+    # Re-translate both new and historical rows. A non-empty title_zh is not
+    # sufficient: previous failed translations were incorrectly stored as the
+    # original English title.
+    title_jobs = [x for x in items if needs_translation(x.get('title',''), x.get('title_zh',''))]
+    if title_jobs:
+        with ThreadPoolExecutor(max_workers=8) as ex:
+            futs = {ex.submit(translate, x.get('title','')): x for x in title_jobs}
+            for fut in as_completed(futs):
+                x = futs[fut]
+                try:
+                    result = fut.result()
+                    x['title_zh'] = result if result and has_chinese(result) else ''
+                except Exception:
+                    x['title_zh'] = ''
+
+    to_translate = [x for x in items if x.get('summary') and needs_translation(x.get('summary',''), x.get('summary_zh',''))]
     if to_translate:
-        with ThreadPoolExecutor(max_workers=10) as ex:
+        with ThreadPoolExecutor(max_workers=8) as ex:
             futs = {ex.submit(translate, compact(x.get('summary',''), 360)): x for x in to_translate}
             for fut in as_completed(futs):
                 x = futs[fut]
                 try:
-                    x['summary_zh'] = compact(fut.result(), 180)
+                    result = compact(fut.result(), 180)
+                    x['summary_zh'] = result if result and has_chinese(result) else ''
                 except Exception:
                     x['summary_zh'] = ''
 
     for x in items:
-        if not x.get('summary_zh') or weak_summary(x.get('summary_zh',''), x.get('title_zh') or x.get('title','')):
-            title = clean(x.get('title_zh') or x.get('title') or '')
+        if not x.get('title_zh') and has_chinese(x.get('title','')):
+            x['title_zh'] = x.get('title','')
+        if not x.get('summary_zh'):
+            title = clean(x.get('title_zh') or '')
             topic = x.get('topic') or '行业动态'
-            x['summary_zh'] = f'{topic}：文章主要介绍{title.rstrip("。！？!?")}。' if title else '原文摘要暂未识别。'
+            x['summary_zh'] = f'{topic}：{title}。' if title else '中文摘要翻译暂不可用，请查看原文。'
         classify_segment(x)
 
     def sort_key(x):
