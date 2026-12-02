@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-01T02:01:08Z",
+  "generated_at": "2026-12-02T02:25:31Z",
   "last_scan_scope": "all",
   "sources": {
     "hot-brand-purina": {
       "status": "error",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "error": "HTTP Error 403: Forbidden"
     },
     "hot-brand-unicharm": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 10
     },
     "hot-specialty-chewy": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 3
     },
     "hot-specialty-petco": {
       "status": "error",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "error": "HTTP Error 403: Forbidden"
     },
     "hot-specialty-pah": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 1
     },
     "hot-mass-walmart": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 0
     },
     "hot-mass-target": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 0
     },
     "hot-mass-carrefour": {
       "status": "error",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "error": "HTTP Error 403: Forbidden"
     },
     "hot-drugstore-dm": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 0
     },
     "hot-drugstore-rossmann": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 0
     },
     "hot-market-rakuten": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 0
     },
     "hot-market-amazon": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 0
     },
     "hot-trade-global": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
+      "checked_at": "2026-12-02T02:25:31Z",
       "items_found": 79
     },
     "hot-trade-us": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "items_found": 79
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 34
     },
     "hot-trade-eu": {
-      "status": "error",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 26
     },
     "hot-trade-asia": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "items_found": 62
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 18
     },
     "hot-trade-sa": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "items_found": 67
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 27
     },
     "hot-food-global": {
-      "status": "error",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 45
     },
     "hot-food-us": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "items_found": 39
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 38
     },
     "hot-food-eu": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "items_found": 46
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 98
     },
     "hot-food-asia": {
-      "status": "error",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "error": "HTTP Error 429: Too Many Requests"
+      "status": "ok",
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 24
     },
     "hot-food-sa": {
       "status": "ok",
-      "checked_at": "2026-12-01T02:01:08Z",
-      "items_found": 69
+      "checked_at": "2026-12-02T02:25:31Z",
+      "items_found": 41
     }
   }
 }
