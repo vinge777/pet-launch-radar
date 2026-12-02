@@ -133,17 +133,17 @@ def translate(text):
     # Google Translate's public endpoint is retried because occasional TLS,
     # throttling and transient gateway errors previously caused English to be
     # silently written into title_zh.
-    for attempt in range(3):
+    for attempt in range(2):
         try:
             q = urllib.parse.urlencode({'client':'gtx','sl':'auto','tl':'zh-CN','dt':'t','q':text})
-            data = json.loads(fetch('https://translate.googleapis.com/translate_a/single?' + q, timeout=15))
+            data = json.loads(fetch('https://translate.googleapis.com/translate_a/single?' + q, timeout=10))
             result = ''.join(p[0] for p in (data[0] or []) if p and p[0]).strip()
             if has_chinese(result) and fp(result) != fp(text):
                 return result
         except Exception:
             pass
-        if attempt < 2:
-            time.sleep(1.2 * (attempt + 1))
+        if attempt < 1:
+            time.sleep(1.0)
 
     # Secondary provider for cases where Google's endpoint is unavailable.
     try:
@@ -250,6 +250,7 @@ def main():
     # sufficient: previous failed translations were incorrectly stored as the
     # original English title.
     title_jobs = [x for x in items if needs_translation(x.get('title',''), x.get('title_zh',''))]
+    title_jobs = title_jobs[:100]  # bound translation work per scan; the next run continues the remaining backlog
     if title_jobs:
         with ThreadPoolExecutor(max_workers=8) as ex:
             futs = {ex.submit(translate, x.get('title','')): x for x in title_jobs}
@@ -263,6 +264,7 @@ def main():
 
     # Do not re-translate every legacy summary on each scan. Only fill summaries that are missing or not Chinese; this keeps the daily scan bounded while titles are always repaired above.
     to_translate = [x for x in items if x.get('summary') and (not x.get('summary_zh') or not has_chinese(x.get('summary_zh','')))]
+    to_translate = to_translate[:60]  # summaries are secondary to titles; process a bounded backlog
     if to_translate:
         with ThreadPoolExecutor(max_workers=8) as ex:
             futs = {ex.submit(translate, compact(x.get('summary',''), 360)): x for x in to_translate}
