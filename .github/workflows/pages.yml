@@ -18,8 +18,11 @@ jobs:
   deploy:
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deploy_attempt_1.outputs.page_url || steps.deploy_attempt_2.outputs.page_url || steps.deploy_attempt_3.outputs.page_url }}
     runs-on: ubuntu-latest
+    concurrency:
+      group: pet-launch-radar-pages-deployment
+      cancel-in-progress: false
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -31,6 +34,37 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: .
-      - name: Deploy to GitHub Pages
-        id: deployment
+      # Retry when the Pages artifact API briefly fails to find a just-uploaded artifact.
+      - name: Deploy to GitHub Pages (attempt 1)
+        id: deploy_attempt_1
         uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before deployment retry 2
+        if: steps.deploy_attempt_1.outcome == 'failure'
+        run: sleep 20
+      - name: Deploy to GitHub Pages (attempt 2)
+        id: deploy_attempt_2
+        if: steps.deploy_attempt_1.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Wait before deployment retry 3
+        if: steps.deploy_attempt_1.outcome == 'failure' && steps.deploy_attempt_2.outcome == 'failure'
+        run: sleep 40
+      - name: Deploy to GitHub Pages (attempt 3)
+        id: deploy_attempt_3
+        if: steps.deploy_attempt_1.outcome == 'failure' && steps.deploy_attempt_2.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      - name: Verify that one Pages deployment succeeded
+        if: always()
+        env:
+          DEPLOY_1: ${{ steps.deploy_attempt_1.outcome }}
+          DEPLOY_2: ${{ steps.deploy_attempt_2.outcome }}
+          DEPLOY_3: ${{ steps.deploy_attempt_3.outcome }}
+        run: |
+          echo "Deployment attempts: $DEPLOY_1 / $DEPLOY_2 / $DEPLOY_3"
+          if [[ "$DEPLOY_1" == "success" || "$DEPLOY_2" == "success" || "$DEPLOY_3" == "success" ]]; then
+            exit 0
+          fi
+          echo "::error::GitHub Pages deployment failed after three attempts."
+          exit 1
