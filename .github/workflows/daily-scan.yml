@@ -57,6 +57,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Install verified HTTPS certificate bundle
+        run: python -m pip install --disable-pip-version-check certifi
+
       - name: Merge expanded monitoring config
         run: python scripts/merge_monitoring_config.py
 
