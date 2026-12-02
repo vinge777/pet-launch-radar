@@ -261,7 +261,8 @@ def main():
                 except Exception:
                     x['title_zh'] = ''
 
-    to_translate = [x for x in items if x.get('summary') and needs_translation(x.get('summary',''), x.get('summary_zh',''))]
+    # Do not re-translate every legacy summary on each scan. Only fill summaries that are missing or not Chinese; this keeps the daily scan bounded while titles are always repaired above.
+    to_translate = [x for x in items if x.get('summary') and (not x.get('summary_zh') or not has_chinese(x.get('summary_zh','')))]
     if to_translate:
         with ThreadPoolExecutor(max_workers=8) as ex:
             futs = {ex.submit(translate, compact(x.get('summary',''), 360)): x for x in to_translate}
