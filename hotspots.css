@@ -9,3 +9,5 @@
 .favorite-tools .favorite-tool-buttons button{height:32px!important;font-size:11px;font-weight:700;cursor:pointer;background:white;border-color:#d9e2df;white-space:nowrap}
 .favorite-tools .favorite-tool-buttons button:hover{background:#edf7f2}
 @media(max-width:760px){.favorite-tools{display:block}.favorite-tool-buttons{margin-top:9px;flex-wrap:wrap}}
+
+.hotspot-original-title{margin:2px 0 8px;color:#7b8790;font-size:11px;line-height:1.55;overflow-wrap:anywhere}
