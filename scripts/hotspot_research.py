@@ -4,6 +4,7 @@ import email.utils
 import html as html_lib
 import json
 import re
+import ssl
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -16,6 +17,12 @@ CONFIG = ROOT / "config" / "research-sources.json"
 DATA = ROOT / "data" / "hotspots.json"
 UA = "Mozilla/5.0 (compatible; PetLaunchRadar-Research/1.0; +https://github.com/vinge777/pet-launch-radar)"
 
+try:
+    import certifi
+    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CONTEXT = ssl.create_default_context()
+
 PET_TERMS = re.compile(r"\b(?:pet|pets|dog|dogs|cat|cats|canine|feline|companion animal|pet food|petfood|pet care|veterinary)\b", re.I)
 RESEARCH_TERMS = re.compile(r"\b(?:report|research|study|survey|data|insight|analysis|science|scientific|nutrition|guideline|market|trend|innovation|microbiome|feeding|diet|ingredient|processing|health|wellness)\b", re.I)
 ADMIN_TERMS = re.compile(r"\b(?:appoint|appointment|ceo|cfo|coo|cto|board member|board director|leadership change|management change|resign|retire|promotion|annual general meeting|agm|governance)\b", re.I)
@@ -25,7 +32,7 @@ SUPPLY_TERMS = re.compile(r"\b(?:toy|toys|collar|leash|harness|bed|bedding|litte
 
 def fetch(url, timeout=18):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CONTEXT) as resp:
         raw = resp.read()
         charset = resp.headers.get_content_charset() or "utf-8"
         return raw.decode(charset, errors="replace")
