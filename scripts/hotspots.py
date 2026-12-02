@@ -4,6 +4,7 @@ import email.utils
 import html as html_lib
 import json
 import re
+import ssl
 import time
 import urllib.parse
 import urllib.request
@@ -18,6 +19,12 @@ CONFIG = ROOT / "config" / "hotspot-sources.json"
 OUT = ROOT / "data" / "hotspots.json"
 STATE = ROOT / "data" / "hotspot-state.json"
 UA = "Mozilla/5.0 (compatible; PetLaunchRadar/1.0; +https://github.com/vinge777/pet-launch-radar)"
+
+try:
+    import certifi
+    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CONTEXT = ssl.create_default_context()
 VALID_CHANNELS = {"brand_official","specialty_retail","mass_retail","drugstore","marketplace","trade_media"}
 PET_TERMS = re.compile(
     r"(?:\b(?:pet|pets|dog|dogs|cat|cats|puppy|puppies|kitten|kittens|animal|animals|canine|feline|pet food|petfood|pet care|veterinary|nutrition|treat|treats|chew|chews|tier|hund|katze|futter|haustier|chien|chat|animalerie|mascota|perro|gato|ração|cachorro)\b|ペット|犬|猫|반려동물|강아지|고양이)",
@@ -83,7 +90,7 @@ class AnchorParser(HTMLParser):
 
 def fetch(url, timeout=20):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=timeout) as resp:
+    with urllib.request.urlopen(req, timeout=timeout, context=SSL_CONTEXT) as resp:
         raw = resp.read()
         charset = resp.headers.get_content_charset() or "utf-8"
         return raw.decode(charset, errors="replace")
