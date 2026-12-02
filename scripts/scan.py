@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import re
+import ssl
 import time
 import urllib.parse
 import urllib.request
@@ -18,6 +19,12 @@ STATUS = ROOT / "data" / "source-status.json"
 DISCOVERY = ROOT / "data" / "discovery.json"
 SEEN = ROOT / "data" / "discovered-links.json"
 UA = "Mozilla/5.0 (compatible; PetLaunchRadar/1.0; +https://github.com/vinge777/pet-launch-radar)"
+
+try:
+    import certifi
+    SSL_CONTEXT = ssl.create_default_context(cafile=certifi.where())
+except ImportError:
+    SSL_CONTEXT = ssl.create_default_context()
 VALID_CHANNELS = {
     "brand_official", "specialty_retail", "mass_retail",
     "drugstore", "marketplace", "trade_media"
@@ -72,7 +79,7 @@ class AnchorParser(HTMLParser):
 
 def fetch(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en-US,en;q=0.8"})
-    with urllib.request.urlopen(req, timeout=25) as resp:
+    with urllib.request.urlopen(req, timeout=25, context=SSL_CONTEXT) as resp:
         raw = resp.read()
         ctype = resp.headers.get_content_charset() or "utf-8"
         try:
