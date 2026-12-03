@@ -1,10 +1,45 @@
 {
-  "generated_at": "2026-12-02T07:35:51Z",
+  "generated_at": "2026-12-03T07:16:42Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 108
+    "kept": 109
   },
   "products": [
+    {
+      "id": "auto-1373b8c3b34f6431",
+      "brand": "Nulo",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Social Ambassador Program",
+      "species": "Other",
+      "category": "Other",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-03T07:16:06Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Nulo Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 4 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Nulo Official",
+          "url": "https://nulo.com/social-ambassador-program",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://nulo.com/social-ambassador-program",
+      "review_count_at_detection": 4
+    },
     {
       "id": "auto-dd060c763aed8e32",
       "brand": "Hill's",
