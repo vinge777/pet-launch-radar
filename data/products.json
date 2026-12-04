@@ -1,10 +1,44 @@
 {
-  "generated_at": "2026-12-03T07:16:42Z",
+  "generated_at": "2026-12-04T07:55:52Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 109
+    "kept": 110
   },
   "products": [
+    {
+      "id": "auto-9f53a75c04226887",
+      "brand": "Stella & Chewy's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Red Meat Wild Weenies for Dogs",
+      "species": "Dog",
+      "category": "Other",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-04T07:55:12Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Stella & Chewy's Official 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Stella & Chewy's Official",
+          "url": "https://www.stellaandchewys.com/collections/dog-food/products/red-meat-wild-weenies",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.stellaandchewys.com/collections/dog-food/products/red-meat-wild-weenies"
+    },
     {
       "id": "auto-1373b8c3b34f6431",
       "brand": "Nulo",
