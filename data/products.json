@@ -1,10 +1,44 @@
 {
-  "generated_at": "2026-12-07T08:07:10Z",
+  "generated_at": "2026-12-08T01:59:06Z",
   "quality_gate": {
     "removed": 0,
     "kept": 110
   },
   "products": [
+    {
+      "id": "auto-71542cc7dab1e030",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Perfect Weight Small Bites Chicken & Brown Rice Recipe Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T01:58:32Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-mature-adult-small-bites-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-mature-adult-small-bites-dry"
+    },
     {
       "id": "auto-9f53a75c04226887",
       "brand": "Stella & Chewy's",
@@ -73,40 +107,6 @@
       ],
       "product_url": "https://nulo.com/social-ambassador-program",
       "review_count_at_detection": 4
-    },
-    {
-      "id": "auto-dd060c763aed8e32",
-      "brand": "Hill's",
-      "brand_origin_country": "United States",
-      "origin_verified": true,
-      "product_name": "Adult Perfect Weight Small Bites Chicken & Brown Rice Recipe Dog Food",
-      "species": "Dog",
-      "category": "Food",
-      "market_region": "North America",
-      "country": "United States",
-      "launch_date": null,
-      "launch_date_verified": false,
-      "first_seen_at": "2026-11-30T08:19:17Z",
-      "newness_status": "verified",
-      "newness_type": "new_product_or_sku",
-      "newness_confidence": "high",
-      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
-      "tags": [
-        "Auto-verified",
-        "Launch Signal"
-      ],
-      "image_url": "",
-      "evidence": [
-        "official"
-      ],
-      "sources": [
-        {
-          "name": "Hill's Official Dog Food",
-          "url": "https://www.hillspet.com/dog-food/science-diet-adult-small-mini-beef-barley-entree-canned",
-          "page_type": "product_detail"
-        }
-      ],
-      "product_url": "https://www.hillspet.com/dog-food/science-diet-adult-small-mini-beef-barley-entree-canned"
     },
     {
       "id": "auto-00f4c561faf0547c",
