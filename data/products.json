@@ -1,10 +1,588 @@
 {
-  "generated_at": "2026-12-08T01:59:06Z",
+  "generated_at": "2026-12-08T18:23:13Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 110
+    "kept": 127
   },
   "products": [
+    {
+      "id": "auto-d9197f76ca5d615f",
+      "brand": "Purina",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "HAPPi New Year cat tower contest",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "Global",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "candidate_verified",
+      "newness_type": "new_product_or_line",
+      "newness_confidence": "medium",
+      "summary": "自动扫描从 Petfood Industry Launch Watch 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "trade_media"
+      ],
+      "sources": [
+        {
+          "name": "Petfood Industry Launch Watch",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQTVhIYU5HWnp3dXpIM3VNOTNyVUxrY0stblhFWE10N1VDNG5EUDFKMlBlWDJZWEc5dzIxWnJPTklJakowY1JXZFkyQ3JSTjV0VmpuampUSHZyV0IzcGI1SDhZV0Y0VFUyMWplUVlaZGc4ZjFiN2Z3Rl92OUVmNTlRU0FITEhJMmJZMVlKTXdFci1jVkdtaTZ5MklwaWF5cTdEdTlndnoyVkMzM2ZWZkJlR2NONVVFUWFVZ3ZyeHFfYW0tcnFh?oc=5",
+          "page_type": "launch_announcement"
+        }
+      ],
+      "source_published_at": "2026-12-08T15:37:52Z"
+    },
+    {
+      "id": "auto-350a610f63e50245",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult 7+ Small & Mini Chicken & Barley Entrée Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-mature-adult-small-paws-chicken-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-mature-adult-small-paws-chicken-canned"
+    },
+    {
+      "id": "auto-2b68918a2621682b",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Perfect Digestion Salmon & Brown Rice Recipe Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-adult-perfect-digestion-salmon-oats-rice-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-adult-perfect-digestion-salmon-oats-rice-dry"
+    },
+    {
+      "id": "auto-78aebe385dd687a1",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Perfect Weight Vegetables and Salmon Stew Dog Food",
+      "species": "Dog",
+      "category": "Wet Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-adult-perfect-weight-salmon-veg-stew-pouch",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-adult-perfect-weight-salmon-veg-stew-pouch"
+    },
+    {
+      "id": "auto-7dd5072280a3fa12",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Salmon & Barley Entrée Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-adult-salmon-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-adult-salmon-canned"
+    },
+    {
+      "id": "auto-0c40d6f6d0b03087",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Sensitive Stomach & Skin Pollock Meal & Insect Recipe Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-adult-sensitive-stomach-skin-pollock-insect-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-adult-sensitive-stomach-skin-pollock-insect-dry"
+    },
+    {
+      "id": "auto-0883ff1ecf2aac66",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Sensitive Stomach & Skin Tender Turkey & Rice Stew dog food",
+      "species": "Dog",
+      "category": "Wet Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-adult-sensitive-stomach-skin-tender-turkey-rice-stew-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-adult-sensitive-stomach-skin-tender-turkey-rice-stew-canned"
+    },
+    {
+      "id": "auto-c586489b31557804",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Derm Complete Rice & Egg Recipe Wet Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/prescription-diet-derm-complete-skin-care-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/prescription-diet-derm-complete-skin-care-canned"
+    },
+    {
+      "id": "auto-1716f5c60748cd0e",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Mature Adult Healthy Cuisine Chicken & Vegetables Stew Dog Food",
+      "species": "Dog",
+      "category": "Wet Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/science-diet-mature-adult-healthy-cuisine-chicken-vegetables-stew-pouch",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/science-diet-mature-adult-healthy-cuisine-chicken-vegetables-stew-pouch"
+    },
+    {
+      "id": "auto-03aeba3db315e9f0",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Natural Flexi-Stix Jerky Treats with Real Turkey Dog Treat",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/hills-natural-flexi-stix-turkey-jerky-adult-treats",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/hills-natural-flexi-stix-turkey-jerky-adult-treats"
+    },
+    {
+      "id": "auto-2eb7dd0069387bf7",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Natural Soft Savories Peanut Butter & Banana Dog Treats",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/hills-natural-soft-savories-peanut-butter-banana-adult-treats",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/hills-natural-soft-savories-peanut-butter-banana-adult-treats"
+    },
+    {
+      "id": "auto-e3e1535958559c23",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Savory Salmon Entrée Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/science-diet-adult-salmon-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/science-diet-adult-salmon-canned"
+    },
+    {
+      "id": "auto-7145dc8edd471c1f",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "k/d with Ocean Fish Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/science-diet-mature-adult-senior-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/science-diet-mature-adult-senior-dry"
+    },
+    {
+      "id": "auto-22c33df5b9a826d9",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Healthy Cuisine Poached Salmon & Spinach Medley Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/science-diet-adult-healthy-cuisine-salmon-spinach-medley-stew-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/science-diet-adult-healthy-cuisine-salmon-spinach-medley-stew-canned"
+    },
+    {
+      "id": "auto-bf67ccc39ce02eae",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Perfect Weight Vegetable & Turkey Medley Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/science-diet-adult-perfect-weight-veg-turkey-medley-stew-canned",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/science-diet-adult-perfect-weight-veg-turkey-medley-stew-canned"
+    },
+    {
+      "id": "auto-fad085e90e058214",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "d/d Duck & Green Pea Recipe Dry Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/prescription-diet-dd-duck-green-pea-skin-care-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/prescription-diet-dd-duck-green-pea-skin-care-dry"
+    },
+    {
+      "id": "auto-55ac6c4c0b37bef1",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Hill's Prescription Diet k/d + z/d Hydrolyzed Chicken Flavor Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-08T18:22:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/prescription-diet-kd-zd-hydrolyzed-chicken-kidney-care-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/prescription-diet-kd-zd-hydrolyzed-chicken-kidney-care-dry"
+    },
     {
       "id": "auto-71542cc7dab1e030",
       "brand": "Hill's",
