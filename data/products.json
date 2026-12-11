@@ -1,10 +1,44 @@
 {
-  "generated_at": "2026-12-10T22:40:47Z",
+  "generated_at": "2026-12-11T15:04:32Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 142
+    "kept": 143
   },
   "products": [
+    {
+      "id": "auto-1c9b3f0db9678d3c",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Adult Sensitive Stomach & Skin Pollock Meal and Barley Recipe Cat Food",
+      "species": "Cat",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-11T15:03:58Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Cat Food",
+          "url": "https://www.hillspet.com/cat-food/science-diet-adult-sensitive-stomach-skin-pollock-barley-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/cat-food/science-diet-adult-sensitive-stomach-skin-pollock-barley-dry"
+    },
     {
       "id": "auto-26be2e18b8928ae4",
       "brand": "Hill's",
