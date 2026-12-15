@@ -1,10 +1,78 @@
 {
-  "generated_at": "2026-12-14T14:02:12Z",
+  "generated_at": "2026-12-15T13:55:15Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 143
+    "kept": 145
   },
   "products": [
+    {
+      "id": "auto-5c14f9e067ad7158",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Metabolic Chicken Flavor Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-15T13:54:42Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/pd-canine-metabolic-dry",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/pd-canine-metabolic-dry"
+    },
+    {
+      "id": "auto-2d4de417c2848288",
+      "brand": "Hill's",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Soft & Chewy Training Treats with Real Chicken Dog Treat",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-15T13:54:42Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Hill's Official Dog Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Hill's Official Dog Food",
+          "url": "https://www.hillspet.com/dog-food/hills-natural-trainings-soft-and-chewy-real-chicken-adult-treats",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.hillspet.com/dog-food/hills-natural-trainings-soft-and-chewy-real-chicken-adult-treats"
+    },
     {
       "id": "auto-1c9b3f0db9678d3c",
       "brand": "Hill's",
