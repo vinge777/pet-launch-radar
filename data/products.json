@@ -1,10 +1,45 @@
 {
-  "generated_at": "2026-12-15T13:55:15Z",
+  "generated_at": "2026-12-16T08:32:48Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 145
+    "kept": 146
   },
   "products": [
+    {
+      "id": "auto-aa26a6472adf7756",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Grain Free Dog Food",
+      "species": "Dog",
+      "category": "Food",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-16T08:32:16Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 1339 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/collections/range-grain-free",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/collections/range-grain-free",
+      "review_count_at_detection": 1339
+    },
     {
       "id": "auto-5c14f9e067ad7158",
       "brand": "Hill's",
