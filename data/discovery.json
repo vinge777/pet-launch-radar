@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:17:19Z",
+  "generated_at": "2026-12-20T04:58:12Z",
   "last_scan_scope": "all",
   "candidates": [
     {
@@ -3986,6 +3986,22 @@
       "discovered_at": "2026-10-10T12:50:19Z",
       "review_status": "rejected_stale_news",
       "priority": 55,
+      "focus_group": null,
+      "note": "Auto-discovered candidate. Verify brand origin, launch recency and product-detail URL before moving to products.json."
+    },
+    {
+      "id": "brand-forthglade-a5609cab1d4caff5",
+      "title": "Create an account",
+      "url": "https://account.forthglade.com?locale=en®ion_country=GB&buyer_flags=eyJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJmb3J0aGdsYWRlLXN0b3JlLm15c2hvcGlmeS5jb20iLCJmbGFncyI6W10sImV4cCI6MTc5ODM0NzQ2NywibmJmIjoxNzk3NzQyNjY3fQ.HiXJGYR6YxszGALD7_fZQOsPIf7DnSBlvlM3UpWELwA",
+      "source_id": "brand-forthglade",
+      "source_name": "Forthglade Official",
+      "region": "Europe",
+      "country": "United Kingdom",
+      "channel_type": "brand_official",
+      "published_at": null,
+      "discovered_at": "2026-12-20T04:57:42Z",
+      "review_status": "pending",
+      "priority": 50,
       "focus_group": null,
       "note": "Auto-discovered candidate. Verify brand origin, launch recency and product-detail URL before moving to products.json."
     },
@@ -56100,22 +56116,6 @@
       "id": "us-amazon-pet-new-43826f154e6dbec3",
       "title": "146 4815448 7960520",
       "url": "https://www.amazon.com/Deodorizer-Eliminator-Rechargeable-Atomization-Refillable/dp/B0HG78XMDR/ref=zg_bsnr_g_2619533011_d_sccl_4/146-4815448-7960520?psc=1",
-      "source_id": "us-amazon-pet-new",
-      "source_name": "Amazon US Pet Supplies New Releases",
-      "region": "North America",
-      "country": "United States",
-      "channel_type": "marketplace",
-      "published_at": null,
-      "discovered_at": "2026-11-07T03:23:01Z",
-      "review_status": "pending",
-      "priority": 45,
-      "focus_group": null,
-      "note": "Auto-discovered candidate. Verify brand origin, launch recency and product-detail URL before moving to products.json."
-    },
-    {
-      "id": "us-amazon-pet-new-0fb172939051abce",
-      "title": "146 4815448 7960520",
-      "url": "https://www.amazon.com/BARK-SPARK-Poo-Chews-Dogs/dp/B0HGLR9QB8/ref=zg_bsnr_g_2619533011_d_sccl_5/146-4815448-7960520?psc=1",
       "source_id": "us-amazon-pet-new",
       "source_name": "Amazon US Pet Supplies New Releases",
       "region": "North America",
