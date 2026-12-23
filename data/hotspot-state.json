@@ -1,116 +1,116 @@
 {
-  "generated_at": "2026-12-22T23:05:11Z",
+  "generated_at": "2026-12-23T05:59:58Z",
   "last_scan_scope": "all",
   "sources": {
     "hot-brand-purina": {
       "status": "error",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "error": "HTTP Error 403: Forbidden"
     },
     "hot-brand-unicharm": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 10
     },
     "hot-specialty-chewy": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 3
     },
     "hot-specialty-petco": {
       "status": "error",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "error": "HTTP Error 403: Forbidden"
     },
     "hot-specialty-pah": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 0
     },
     "hot-mass-walmart": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 0
     },
     "hot-mass-target": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 0
     },
     "hot-mass-carrefour": {
       "status": "error",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "error": "HTTP Error 403: Forbidden"
     },
     "hot-drugstore-dm": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 0
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 403: Forbidden"
     },
     "hot-drugstore-rossmann": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 0
     },
     "hot-market-rakuten": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 0
     },
     "hot-market-amazon": {
       "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
+      "checked_at": "2026-12-23T05:59:58Z",
       "items_found": 0
     },
     "hot-trade-global": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 77
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-trade-us": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 82
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-trade-eu": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 68
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-trade-asia": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 59
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-trade-sa": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 74
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-food-global": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 97
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "hot-food-us": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 97
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-food-eu": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 98
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-food-asia": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 56
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     },
     "hot-food-sa": {
-      "status": "ok",
-      "checked_at": "2026-12-22T23:05:11Z",
-      "items_found": 69
+      "status": "error",
+      "checked_at": "2026-12-23T05:59:58Z",
+      "error": "HTTP Error 503: Service Unavailable"
     }
   }
 }
