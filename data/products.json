@@ -1,10 +1,290 @@
 {
-  "generated_at": "2026-12-24T06:02:01Z",
+  "generated_at": "2026-12-24T13:51:50Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 147
+    "kept": 155
   },
   "products": [
+    {
+      "id": "auto-58987f26a24a1d4c",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Mega Christmas Dog Food & Treats Box",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/mega-christmas-box?variant=55359476302200",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/mega-christmas-box?variant=55359476302200",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-9a5935941f925057",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Christmas Dog Treats Selection Box",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/christmas-treats-selection-box?variant=55655976731000",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/christmas-treats-selection-box?variant=55655976731000",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-b62f39f2059d9716",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Three Bird Feast Christmas Dog Treats",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/christmas-three-bird-feast-dog-treats?variant=55655974764920",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/christmas-three-bird-feast-dog-treats?variant=55655974764920",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-b49d2fb8279e68c2",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Turkey & Cranberry Christmas Dog Treats",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/christmas-dog-treats-with-turkey-cranberry?variant=55279634841976",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/christmas-dog-treats-with-turkey-cranberry?variant=55279634841976",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-5198aa2d17e0e658",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Calming Dental Sticks for Dogs Single Bag",
+      "species": "Dog",
+      "category": "Supplements",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/calming-dental-sticks-for-dogs-185g?variant=55425757020536",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/calming-dental-sticks-for-dogs-185g?variant=55425757020536",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-b4f57ac79d55a803",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Dental Powder for Dogs with Seaweed & Parsley",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/dental-powder-for-dogs-200g?variant=55450169672056",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/dental-powder-for-dogs-200g?variant=55450169672056",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-50330098c8c62f95",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Dental Sticks",
+      "species": "Other",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/plant-based-dental-sticks-1-x-170g?variant=53620304052600",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/plant-based-dental-sticks-1-x-170g?variant=53620304052600",
+      "review_count_at_detection": 248
+    },
+    {
+      "id": "auto-f65fe234a23ada8f",
+      "brand": "Forthglade",
+      "brand_origin_country": "United Kingdom",
+      "origin_verified": true,
+      "product_name": "Fishy Bites Salmon with Dill",
+      "species": "Dog",
+      "category": "Treats",
+      "market_region": "Europe",
+      "country": "United Kingdom",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-24T13:51:15Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Forthglade Official 发现。品牌官方或行业新品发布信号明确。 当前识别到 248 条评分/评论。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Forthglade Official",
+          "url": "https://forthglade.com/products/fishy-bites-salmon-with-dill-1-x-70g?variant=53620302676344",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://forthglade.com/products/fishy-bites-salmon-with-dill-1-x-70g?variant=53620302676344",
+      "review_count_at_detection": 248
+    },
     {
       "id": "auto-8ddc7f683fc9c81f",
       "brand": "Forthglade",
