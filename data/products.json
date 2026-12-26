@@ -1,10 +1,44 @@
 {
-  "generated_at": "2026-12-26T13:00:20Z",
+  "generated_at": "2026-12-26T21:49:08Z",
   "quality_gate": {
     "removed": 0,
-    "kept": 155
+    "kept": 156
   },
   "products": [
+    {
+      "id": "auto-9e4636b80b0d3493",
+      "brand": "Weruva",
+      "brand_origin_country": "United States",
+      "origin_verified": true,
+      "product_name": "Up to 40% Off We Made Too Much Sale",
+      "species": "Other",
+      "category": "Other",
+      "market_region": "North America",
+      "country": "United States",
+      "launch_date": null,
+      "launch_date_verified": false,
+      "first_seen_at": "2026-12-26T21:48:36Z",
+      "newness_status": "verified",
+      "newness_type": "new_product_or_sku",
+      "newness_confidence": "high",
+      "summary": "自动扫描从 Weruva Official Cat Food 发现。品牌官方或行业新品发布信号明确。",
+      "tags": [
+        "Auto-verified",
+        "Launch Signal"
+      ],
+      "image_url": "",
+      "evidence": [
+        "official"
+      ],
+      "sources": [
+        {
+          "name": "Weruva Official Cat Food",
+          "url": "https://www.weruva.com/collections/whoops-we-made-too-much",
+          "page_type": "product_detail"
+        }
+      ],
+      "product_url": "https://www.weruva.com/collections/whoops-we-made-too-much"
+    },
     {
       "id": "auto-58987f26a24a1d4c",
       "brand": "Forthglade",
