@@ -28,7 +28,7 @@ http.createServer(async(req,res)=>{
         if(bytes>12_000_000)return route.abort();
         const headers={};for(const key of ['content-type','location'])if(typeof response.headers[key]==='string')headers[key]=response.headers[key];
         await route.fulfill({status:response.status,headers,body:response.body});
-      }catch{await route.abort().catch(()=>{});}
+      }catch(error){if(route.request().isNavigationRequest())console.error('Navigation fetch failed:',error instanceof Error?error.message:'unknown');await route.abort().catch(()=>{});}
     });
     await context.routeWebSocket('**/*',socket=>socket.close());
     const page=await context.newPage();
